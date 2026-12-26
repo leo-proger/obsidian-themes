@@ -1,0 +1,9 @@
+{
+  "id": "blue-hour-dock",
+  "name": "Blue Hour Dock",
+  "version": "1.0.4",
+  "minAppVersion": "1.14.0",
+  "description": "A fixed workspace dock with vault controls, note breadcrumbs, and quick navigation.",
+  "author": "Local",
+  "isDesktopOnly": true
+}

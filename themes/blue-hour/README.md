@@ -21,3 +21,10 @@ Keep your existing Minimal Theme Settings.
 2. Copy [`blue-hour.css`](blue-hour.css) to your vault's `.obsidian/snippets/` folder and enable **Blue Hour** under **Settings → Appearance → CSS snippets**.
 3. In **Style Settings → Import**, paste the contents of [`style-settings.json`](style-settings.json).
 4. Apply the Appearance settings listed above.
+
+## Blue Hour Dock
+
+The optional desktop dock shows the current note's path and provides quick navigation from empty tabs. It requires Obsidian 1.14.0 or later.
+
+1. Copy the [`blue-hour-dock`](blue-hour-dock/) folder into your vault's `.obsidian/plugins/` directory.
+2. Restart Obsidian and enable **Blue Hour Dock** under **Settings → Community plugins**.
