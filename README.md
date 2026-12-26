@@ -10,6 +10,7 @@ A collection of color presets for [Minimal Theme](https://github.com/kepano/obsi
 | [Dark Pink](themes/dark-pink/) | <img width="600" alt="Dark Pink" src="themes/dark-pink/preview.png" /> |
 | [Black Blue](themes/black-blue/) | <img width="600" alt="Black Blue" src="themes/black-blue/preview.png" /> |
 | [Dark Amber](themes/dark-amber/) | <img width="600" alt="Dark Amber" src="themes/dark-amber/preview.png" /> |
+| [Blue Hour](themes/blue-hour/) | <img width="600" alt="Blue Hour" src="themes/blue-hour/preview.png" /> |
 
 ## Installation
 
