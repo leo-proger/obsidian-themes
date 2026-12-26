@@ -6,11 +6,11 @@ A collection of color presets for [Minimal Theme](https://github.com/kepano/obsi
 
 | Theme | Preview |
 |-------|---------|
+| [Blue Hour](themes/blue-hour/) | <img width="600" alt="Blue Hour" src="themes/blue-hour/preview.png" /> |
 | [Midnight Lime](themes/midnight-lime/) | <img width="600" alt="Midnight Lime" src="themes/midnight-lime/preview.png" /> |
 | [Dark Pink](themes/dark-pink/) | <img width="600" alt="Dark Pink" src="themes/dark-pink/preview.png" /> |
 | [Black Blue](themes/black-blue/) | <img width="600" alt="Black Blue" src="themes/black-blue/preview.png" /> |
 | [Dark Amber](themes/dark-amber/) | <img width="600" alt="Dark Amber" src="themes/dark-amber/preview.png" /> |
-| [Blue Hour](themes/blue-hour/) | <img width="600" alt="Blue Hour" src="themes/blue-hour/preview.png" /> |
 
 ## Installation
 
@@ -36,7 +36,7 @@ To add your own theme:
    - A short description
    - A settings table (accent color, color scheme, and any other required settings)
    - A screenshot — ideally taken with [`screenshot-template.md`](screenshot-template.md) open in Obsidian, so all previews show comparable content
-6. Add a row to the **Themes** table in this README
+6. Add a row at the top of the **Themes** table in this README
 7. Open a Pull Request
 
 **Naming rules for the folder:**
